@@ -1,0 +1,1079 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dhwani Vora - Robotics & AI Engineer</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #0f172a 0%, #1e293b 50%, #0f172a 100%);
+            color: #e2e8f0;
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        .stars {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+            z-index: 1;
+        }
+
+        .star {
+            position: absolute;
+            width: 2px;
+            height: 2px;
+            background: #e2e8f0;
+            border-radius: 50%;
+            opacity: 0.6;
+            animation: twinkle 3s infinite;
+        }
+
+        @keyframes twinkle {
+            0%, 100% { opacity: 0.3; }
+            50% { opacity: 1; }
+        }
+
+        .container {
+            position: relative;
+            z-index: 2;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Navigation */
+        nav {
+            padding: 20px 0;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            backdrop-filter: blur(10px);
+            margin-bottom: 60px;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: 700;
+            background: linear-gradient(135deg, #60a5fa, #a78bfa);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            letter-spacing: 2px;
+        }
+
+        .nav-right {
+            display: flex;
+            gap: 30px;
+            align-items: center;
+        }
+
+        nav ul {
+            display: flex;
+            gap: 30px;
+            list-style: none;
+        }
+
+        nav a {
+            color: #cbd5e1;
+            text-decoration: none;
+            font-size: 14px;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: #60a5fa;
+        }
+
+        .language-switcher {
+            display: flex;
+            gap: 10px;
+            border: 1px solid rgba(96, 165, 250, 0.3);
+            border-radius: 8px;
+            padding: 5px;
+            background: rgba(30, 41, 59, 0.6);
+        }
+
+        .lang-btn {
+            padding: 6px 12px;
+            border: none;
+            background: transparent;
+            color: #94a3b8;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+            border-radius: 6px;
+            transition: all 0.3s;
+        }
+
+        .lang-btn.active {
+            background: rgba(96, 165, 250, 0.3);
+            color: #60a5fa;
+        }
+
+        .lang-btn:hover {
+            color: #60a5fa;
+        }
+
+        /* Hero Section */
+        .hero {
+            margin-bottom: 100px;
+            animation: slideInDown 0.8s ease-out;
+        }
+
+        .hero h1 {
+            font-size: 54px;
+            font-weight: 800;
+            margin-bottom: 10px;
+            background: linear-gradient(135deg, #60a5fa, #a78bfa);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            line-height: 1.2;
+        }
+
+        .hero .title {
+            font-size: 24px;
+            color: #a78bfa;
+            margin-bottom: 20px;
+            font-weight: 600;
+        }
+
+        .hero .tagline {
+            font-size: 18px;
+            color: #60a5fa;
+            margin-bottom: 25px;
+            font-weight: 500;
+            font-style: italic;
+        }
+
+        .hero p {
+            font-size: 16px;
+            color: #cbd5e1;
+            margin-bottom: 20px;
+            max-width: 700px;
+            line-height: 1.8;
+        }
+
+        .cta-buttons {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+            margin-top: 30px;
+        }
+
+        .btn {
+            padding: 12px 30px;
+            border-radius: 8px;
+            border: 2px solid;
+            background: transparent;
+            cursor: pointer;
+            font-weight: 600;
+            font-size: 14px;
+            transition: all 0.3s;
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        .btn-primary {
+            border-color: #60a5fa;
+            color: #60a5fa;
+        }
+
+        .btn-primary:hover {
+            background: #60a5fa;
+            color: #0f172a;
+            transform: translateY(-2px);
+            box-shadow: 0 10px 25px rgba(96, 165, 250, 0.3);
+        }
+
+        .btn-secondary {
+            border-color: #a78bfa;
+            color: #a78bfa;
+        }
+
+        .btn-secondary:hover {
+            background: #a78bfa;
+            color: #0f172a;
+            transform: translateY(-2px);
+            box-shadow: 0 10px 25px rgba(167, 139, 250, 0.3);
+        }
+
+        @keyframes slideInDown {
+            from {
+                opacity: 0;
+                transform: translateY(-30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* About Section */
+        .about {
+            margin-bottom: 100px;
+            background: rgba(30, 41, 59, 0.6);
+            border: 1px solid rgba(148, 163, 184, 0.2);
+            border-radius: 12px;
+            padding: 40px;
+            backdrop-filter: blur(10px);
+        }
+
+        .about h2 {
+            font-size: 32px;
+            font-weight: 700;
+            margin-bottom: 25px;
+            color: #60a5fa;
+        }
+
+        .about p {
+            font-size: 15px;
+            color: #cbd5e1;
+            margin-bottom: 20px;
+            line-height: 1.8;
+        }
+
+        .about-list {
+            margin: 25px 0;
+            padding-left: 20px;
+        }
+
+        .about-list li {
+            list-style: none;
+            margin-bottom: 12px;
+            position: relative;
+            padding-left: 25px;
+            color: #cbd5e1;
+            font-size: 15px;
+        }
+
+        .about-list li:before {
+            content: "▹";
+            position: absolute;
+            left: 0;
+            color: #60a5fa;
+            font-size: 18px;
+            line-height: 1;
+        }
+
+        .highlight {
+            color: #a78bfa;
+            font-weight: 600;
+        }
+
+        /* Section Title */
+        .section-title {
+            font-size: 36px;
+            font-weight: 700;
+            margin-bottom: 50px;
+            text-align: center;
+            color: #60a5fa;
+        }
+
+        .section-subtitle {
+            font-size: 20px;
+            font-weight: 600;
+            margin-bottom: 30px;
+            color: #a78bfa;
+            margin-top: 40px;
+        }
+
+        /* Skills Section */
+        .skills {
+            margin-bottom: 100px;
+        }
+
+        .skills-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+        }
+
+        .skill-category {
+            background: rgba(30, 41, 59, 0.8);
+            border: 1px solid rgba(148, 163, 184, 0.2);
+            border-radius: 12px;
+            padding: 25px;
+            backdrop-filter: blur(10px);
+            transition: all 0.3s;
+        }
+
+        .skill-category:hover {
+            border-color: rgba(96, 165, 250, 0.5);
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(96, 165, 250, 0.1);
+        }
+
+        .skill-category h3 {
+            color: #a78bfa;
+            font-size: 18px;
+            margin-bottom: 20px;
+            font-weight: 700;
+        }
+
+        .skill-list {
+            list-style: none;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .skill-tag {
+            background: rgba(96, 165, 250, 0.1);
+            border: 1px solid rgba(96, 165, 250, 0.3);
+            color: #60a5fa;
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-size: 13px;
+            font-weight: 500;
+        }
+
+        /* Projects Section */
+        .projects {
+            margin-bottom: 100px;
+        }
+
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 30px;
+        }
+
+        .project-card {
+            background: rgba(30, 41, 59, 0.8);
+            border: 1px solid rgba(148, 163, 184, 0.2);
+            border-radius: 12px;
+            padding: 30px;
+            transition: all 0.3s;
+            backdrop-filter: blur(10px);
+            animation: slideInUp 0.8s ease-out;
+        }
+
+        .project-card:hover {
+            border-color: rgba(96, 165, 250, 0.5);
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(96, 165, 250, 0.1);
+        }
+
+        @keyframes slideInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .project-header {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            margin-bottom: 20px;
+        }
+
+        .project-icon {
+            width: 50px;
+            height: 50px;
+            background: linear-gradient(135deg, #60a5fa, #a78bfa);
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 26px;
+        }
+
+        .project-title {
+            font-size: 20px;
+            font-weight: 700;
+            color: #60a5fa;
+        }
+
+        .project-description {
+            color: #cbd5e1;
+            margin-bottom: 20px;
+            font-size: 14px;
+            line-height: 1.7;
+        }
+
+        .project-highlights {
+            background: rgba(96, 165, 250, 0.05);
+            border-left: 3px solid #60a5fa;
+            padding: 15px;
+            margin-bottom: 20px;
+            border-radius: 4px;
+        }
+
+        .project-highlights ul {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        .project-highlights li {
+            margin-bottom: 8px;
+            padding-left: 20px;
+            position: relative;
+            color: #cbd5e1;
+            font-size: 13px;
+        }
+
+        .project-highlights li:before {
+            content: "→";
+            position: absolute;
+            left: 0;
+            color: #60a5fa;
+        }
+
+        .tech-stack {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+            margin-bottom: 20px;
+        }
+
+        .tech-tag {
+            background: rgba(167, 139, 250, 0.1);
+            border: 1px solid rgba(167, 139, 250, 0.3);
+            color: #a78bfa;
+            padding: 6px 12px;
+            border-radius: 20px;
+            font-size: 12px;
+        }
+
+        /* Content Sections */
+        .content-section {
+            background: rgba(30, 41, 59, 0.6);
+            border: 1px solid rgba(148, 163, 184, 0.2);
+            border-radius: 12px;
+            padding: 40px;
+            margin-bottom: 50px;
+            backdrop-filter: blur(10px);
+        }
+
+        .content-section h2 {
+            font-size: 28px;
+            font-weight: 700;
+            margin-bottom: 25px;
+            color: #60a5fa;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .content-section h3 {
+            font-size: 18px;
+            font-weight: 700;
+            margin-top: 25px;
+            margin-bottom: 15px;
+            color: #a78bfa;
+        }
+
+        .content-section p {
+            color: #cbd5e1;
+            margin-bottom: 15px;
+            font-size: 15px;
+            line-height: 1.8;
+        }
+
+        .content-section ul {
+            margin-left: 20px;
+            margin-bottom: 20px;
+        }
+
+        .content-section li {
+            color: #cbd5e1;
+            margin-bottom: 12px;
+            font-size: 15px;
+        }
+
+        .content-section li:before {
+            content: "• ";
+            color: #60a5fa;
+            font-weight: bold;
+            margin-right: 8px;
+        }
+
+        /* Philosophy Section */
+        .philosophy {
+            background: linear-gradient(135deg, rgba(96, 165, 250, 0.1) 0%, rgba(167, 139, 250, 0.1) 100%);
+            border: 1px solid rgba(96, 165, 250, 0.3);
+            border-radius: 12px;
+            padding: 40px;
+            margin-bottom: 100px;
+            backdrop-filter: blur(10px);
+            text-align: center;
+        }
+
+        .philosophy h2 {
+            font-size: 28px;
+            font-weight: 700;
+            margin-bottom: 20px;
+            color: #60a5fa;
+        }
+
+        .philosophy p {
+            font-size: 18px;
+            color: #cbd5e1;
+            font-style: italic;
+            line-height: 1.8;
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        /* Contact Section */
+        .contact {
+            text-align: center;
+            padding: 80px 30px;
+            background: transparent;
+            border-radius: 0;
+            border: none;
+            margin-bottom: 50px;
+            backdrop-filter: none;
+        }
+
+        .contact h2 {
+            font-size: 32px;
+            margin-bottom: 40px;
+            color: #cbd5e1;
+            font-weight: 600;
+        }
+
+        /* Contact Cards */
+        .contact-cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+            margin-top: 40px;
+        }
+
+        .contact-card {
+            background: rgba(30, 41, 59, 0.8);
+            border: 1px solid rgba(96, 165, 250, 0.3);
+            border-radius: 12px;
+            padding: 35px 25px;
+            text-align: center;
+            transition: all 0.3s;
+            text-decoration: none;
+            cursor: pointer;
+            backdrop-filter: blur(10px);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .contact-card:hover {
+            border-color: #60a5fa;
+            background: rgba(30, 41, 59, 0.95);
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(96, 165, 250, 0.15);
+        }
+
+        .contact-icon {
+            font-size: 36px;
+        }
+
+        .contact-label {
+            font-size: 12px;
+            font-weight: 700;
+            color: #a78bfa;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+
+        .contact-value {
+            font-size: 16px;
+            font-weight: 600;
+            color: #60a5fa;
+            word-break: break-word;
+        }
+
+        .contact-card:hover .contact-value {
+            color: #a78bfa;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 30px 0;
+            color: #64748b;
+            border-top: 1px solid rgba(148, 163, 184, 0.1);
+        }
+
+        @media (max-width: 768px) {
+            nav {
+                flex-direction: column;
+                gap: 20px;
+            }
+
+            .nav-right {
+                flex-direction: column;
+                gap: 20px;
+                width: 100%;
+            }
+
+            nav ul {
+                flex-direction: column;
+                gap: 15px;
+                text-align: center;
+            }
+
+            .hero h1 {
+                font-size: 36px;
+            }
+
+            .section-title {
+                font-size: 24px;
+            }
+
+            .content-section {
+                padding: 25px;
+            }
+
+            .projects-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="stars" id="starfield"></div>
+    
+    <div class="container">
+        <!-- Navigation -->
+        <nav>
+            <div class="logo">DHWANI VORA</div>
+            <div class="nav-right">
+                <ul>
+                    <li><a href="#about" data-en="About" data-de="Über mich">About</a></li>
+                    <li><a href="#projects" data-en="Projects" data-de="Projekte">Projects</a></li>
+                    <li><a href="#skills" data-en="Skills" data-de="Fähigkeiten">Skills</a></li>
+                    <li><a href="#journey" data-en="Journey" data-de="Reise">Journey</a></li>
+                    <li><a href="#contact" data-en="Contact" data-de="Kontakt">Contact</a></li>
+                </ul>
+                <div class="language-switcher">
+                    <button class="lang-btn active" data-lang="en">EN</button>
+                    <button class="lang-btn" data-lang="de">DE</button>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Hero Section -->
+        <section class="hero" id="about">
+            <h1>Dhwani Vora</h1>
+            <div class="title" data-en="Robotics & AI Engineer | Mechatronics | Autonomous Systems" data-de="Robotik- & KI-Ingenieurin | Mechatronik | Autonome Systeme">Robotics & AI Engineer | Mechatronics | Autonomous Systems</div>
+            <div class="tagline" data-en="Building intelligent robotic systems that work in the real world — not just simulations." data-de="Bau intelligenter Robotersysteme, die in der realen Welt funktionieren — nicht nur in Simulationen.">Building intelligent robotic systems that work in the real world — not just simulations.</div>
+            <p data-en="Master's student in Mechatronics & Cyber-Physical Systems in Germany, focused on autonomous navigation, sensor fusion, and real-world robotics applications. I design systems that combine hardware + software — from embedded ESP32 robots to simulation environments in Unity." data-de="Masterstudentin in Mechatronik & Cyber-physischen Systemen in Deutschland mit Fokus auf autonome Navigation, Sensorfusion und Robotik-Anwendungen in der realen Welt. Ich entwickle Systeme, die Hardware + Software kombinieren — von eingebetteten ESP32-Robotern bis zu Simulationsumgebungen in Unity.">Master's student in Mechatronics & Cyber-Physical Systems in Germany, focused on autonomous navigation, sensor fusion, and real-world robotics applications. I design systems that combine hardware + software — from embedded ESP32 robots to simulation environments in Unity.</p>
+            <div class="cta-buttons">
+                <a href="https://drive.google.com/file/d/1CPtVPI39NWikXmFLftgRkHhlwChC-kRv/view?usp=sharing" target="_blank" class="btn btn-primary" data-en="Download Resume" data-de="Lebenslauf herunterladen">Download Resume</a>
+                <button class="btn btn-secondary" data-en="Let's Connect" data-de="Lassen Sie uns verbinden" onclick="document.getElementById('contact').scrollIntoView({behavior: 'smooth'})">Let's Connect</button>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="about">
+            <h2 data-en="About Me" data-de="Über mich">About Me</h2>
+            <p data-en="I'm a robotics-focused engineer passionate about building systems that can actually function outside controlled environments." data-de="Ich bin eine auf Robotik spezialisierte Ingenieurin, die leidenschaftlich gerne Systeme baut, die außerhalb kontrollierter Umgebungen funktionieren.">I'm a robotics-focused engineer passionate about building systems that can actually function outside controlled environments.</p>
+            
+            <p data-en="My work lies at the intersection of:" data-de="Meine Arbeit liegt an der Schnittstelle von:">My work lies at the intersection of:</p>
+            <ul class="about-list">
+                <li data-en="Autonomous navigation" data-de="Autonome Navigation">Autonomous navigation</li>
+                <li data-en="Multi-sensor fusion (GPS, IMU, LiDAR)" data-de="Multi-Sensor-Fusion (GPS, IMU, LiDAR)">Multi-sensor fusion (GPS, IMU, LiDAR)</li>
+                <li data-en="Embedded systems (ESP32, FreeRTOS)" data-de="Eingebettete Systeme (ESP32, FreeRTOS)">Embedded systems (ESP32, FreeRTOS)</li>
+                <li data-en="Simulation (Unity, VR)" data-de="Simulation (Unity, VR)">Simulation (Unity, VR)</li>
+            </ul>
+
+            <p data-en="Currently pursuing my Master's in Germany, I actively build hands-on projects to strengthen my practical engineering skills — from autonomous delivery robots to simulation-based training systems." data-de="Ich verfolge derzeit meinen Master in Deutschland und baue aktiv praktische Projekte auf, um meine praktischen Ingenieurkenntnisse zu vertiefen — von autonomen Lieferrobotern bis zu simulationsgestützten Traininingssystemen.">Currently pursuing my Master's in Germany, I actively build hands-on projects to strengthen my practical engineering skills — from autonomous delivery robots to simulation-based training systems.</p>
+
+            <p data-en="I enjoy solving real engineering problems like:" data-de="Ich löse gerne echte Ingenieurprobleme wie:">I enjoy solving real engineering problems like:</p>
+            <ul class="about-list">
+                <li data-en="Handling unreliable GPS signals" data-de="Umgang mit unzuverlässigen GPS-Signalen">Handling unreliable GPS signals</li>
+                <li data-en="Designing fallback navigation strategies" data-de="Entwurf von Fallback-Navigationsstrategien">Designing fallback navigation strategies</li>
+                <li data-en="Making robots robust in dynamic environments" data-de="Robuster Betrieb von Robotern in dynamischen Umgebungen">Making robots robust in dynamic environments</li>
+            </ul>
+
+            <p style="margin-top: 25px;"><span class="highlight" data-en="Goal:" data-de="Ziel:">Goal:</span> <span data-en="Work in advanced robotics teams (Amazon Robotics / autonomous systems / industrial robotics) where I can contribute to scalable, real-world solutions." data-de="Zusammenarbeit in Advanced-Robotics-Teams (Amazon Robotics / autonome Systeme / Industrierobotik), wo ich zu skalierbaren, praktischen Lösungen beitragen kann.">Work in advanced robotics teams (Amazon Robotics / autonomous systems / industrial robotics) where I can contribute to scalable, real-world solutions.</span></p>
+        </section>
+
+        <!-- Projects Section -->
+        <section class="projects" id="projects">
+            <h2 class="section-title" data-en="Featured Projects" data-de="Ausgewählte Projekte">Featured Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-header">
+                        <div class="project-icon">🤖</div>
+                        <div class="project-title" data-en="RoboDog — Autonomous Navigation" data-de="RoboDog — Autonome Navigation">RoboDog — Autonomous Navigation</div>
+                    </div>
+                    <p class="project-description" data-en="Designed and built an autonomous delivery robot capable of navigating between two buildings using hybrid navigation logic with multi-sensor fusion." data-de="Entwickelt und gebaut einen autonomen Lieferroboter, der mit hybrider Navigationslogik und Multi-Sensor-Fusion zwischen zwei Gebäuden navigieren kann.">Designed and built an autonomous delivery robot capable of navigating between two buildings using hybrid navigation logic with multi-sensor fusion.</p>
+                    <div class="tech-stack">
+                        <span class="tech-tag">Python</span>
+                        <span class="tech-tag">ESP32</span>
+                        <span class="tech-tag">LiDAR</span>
+                        <span class="tech-tag">GPS</span>
+                        <span class="tech-tag">IMU</span>
+                    </div>
+                    <div class="project-highlights">
+                        <ul>
+                            <li data-en="Multi-sensor fusion (LiDAR, IMU, GPS) for real-time navigation" data-de="Multi-Sensor-Fusion für Echtzeitnavigation">Multi-sensor fusion for real-time navigation</li>
+                            <li data-en="Adaptive navigation switching between GPS and LiDAR" data-de="Adaptive Navigation zwischen GPS und LiDAR">Adaptive navigation switching</li>
+                            <li data-en="Fallback strategies for GPS-denied environments" data-de="Fallback-Strategien für GPS-Umgebungen">Fallback strategies for GPS-denied areas</li>
+                            <li data-en="FSM for indoor/outdoor navigation modes" data-de="FSM für Innen-/Außennavigation">FSM for indoor/outdoor navigation</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-header">
+                        <div class="project-icon">🌍</div>
+                        <div class="project-title" data-en="Earth Rover (6-Wheel)" data-de="Earth Rover (6-Rad)">Earth Rover (6-Wheel)</div>
+                    </div>
+                    <p class="project-description" data-en="Built a 6-wheel mobile rover platform with Raspberry Pi capable of autonomous navigation and terrain exploration using LiDAR-based sensing." data-de="Erstellung eines 6-rädrigen Rover mit Raspberry Pi für autonome Navigation und Geländeerkundung mit LiDAR-basierter Sensorik.">Built a 6-wheel mobile rover platform with Raspberry Pi capable of autonomous navigation and terrain exploration using LiDAR-based sensing.</p>
+                    <div class="tech-stack">
+                        <span class="tech-tag">Raspberry Pi</span>
+                        <span class="tech-tag">Python</span>
+                        <span class="tech-tag">LiDAR</span>
+                        <span class="tech-tag">Embedded C</span>
+                    </div>
+                    <div class="project-highlights">
+                        <ul>
+                            <li data-en="6-wheel rover with LiDAR-based navigation" data-de="6-Rad-Rover mit LiDAR-Navigation">6-wheel rover with LiDAR navigation</li>
+                            <li data-en="Waypoint navigation using embedded control" data-de="Waypoint-Navigation mit eingebetteter Steuerung">Waypoint navigation system</li>
+                            <li data-en="Real-time obstacle detection" data-de="Echtzeit-Hindernisentdeckung">Real-time obstacle detection</li>
+                            <li data-en="Designed for terrain movement and exploration" data-de="Für Geländebewegungen konzipiert">Designed for terrain exploration</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-header">
+                        <div class="project-icon">👁️</div>
+                        <div class="project-title" data-en="Human Tracking Robot" data-de="Menschenverfolgungsroboter">Human Tracking Robot</div>
+                    </div>
+                    <p class="project-description" data-en="Built real-time detection and tracking system using YOLO and OpenCV, integrating perception with control systems for autonomous following." data-de="Erstellung eines Echtzeit-Erkennungs- und Verfolgungssystems mit YOLO und OpenCV mit Wahrnehmungsintegration und Steuerungssystemen.">Built real-time detection and tracking system using YOLO and OpenCV, integrating perception with control systems for autonomous following.</p>
+                    <div class="tech-stack">
+                        <span class="tech-tag">YOLO</span>
+                        <span class="tech-tag">OpenCV</span>
+                        <span class="tech-tag">Python</span>
+                        <span class="tech-tag">Computer Vision</span>
+                    </div>
+                    <div class="project-highlights">
+                        <ul>
+                            <li data-en="Real-time human detection using YOLO" data-de="Echtzeit-Menschenerkennung mit YOLO">Real-time human detection</li>
+                            <li data-en="Tracking algorithm with OpenCV" data-de="Verfolgungsalgorithmus mit OpenCV">Tracking with OpenCV</li>
+                            <li data-en="Integration with robot control system" data-de="Integration mit Robotersteuerung">Robot control integration</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-header">
+                        <div class="project-icon">🎨</div>
+                        <div class="project-title" data-en="Low Poly Character Design" data-de="Low-Poly Charakterdesign">Low Poly Character Design</div>
+                    </div>
+                    <p class="project-description" data-en="Designed a low-poly 3D character model to understand fundamentals of 3D modeling and asset creation." data-de="Entwurf eines Low-Poly-3D-Charaktermodells zum Verständnis der Grundlagen der 3D-Modellierung und Assetentwicklung.">Designed a low-poly 3D character model to understand fundamentals of 3D modeling and asset creation.</p>
+                    <div class="tech-stack">
+                        <span class="tech-tag">Blender</span>
+                        <span class="tech-tag">3D Modeling</span>
+                        <span class="tech-tag">Asset Creation</span>
+                    </div>
+                    <div class="project-highlights">
+                        <ul>
+                            <li data-en="Learned object manipulation, scaling, and transformations" data-de="Objekt-Manipulationen, Skalierung und Transformationen">Object manipulation, scaling, transformations</li>
+                            <li data-en="Applied mirroring techniques for symmetric modeling" data-de="Spiegeltechniken für symmetrische Modellierung">Mirroring techniques for symmetric modeling</li>
+                            <li data-en="Understood mesh structure and basic topology" data-de="Mesh-Struktur und grundlegende Topologie">Mesh structure and basic topology</li>
+                            <li data-en="Built foundational skills for creating custom assets" data-de="Grundkenntnisse für benutzerdefinierte Assets">Foundational asset creation skills</li>
+                        </ul>
+                    </div>
+                    <p style="color: #94a3b8; font-size: 13px; margin-top: 15px; font-style: italic;" data-en="Why it matters: Helped understand how 3D assets are structured and optimized for simulation environments." data-de="Warum es wichtig ist: Verständnis für Struktur und Optimierung von 3D-Assets in Simulationsumgebungen.">Why it matters: Helped understand how 3D assets are structured and optimized for simulation environments.</p>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-header">
+                        <div class="project-icon">🏍️</div>
+                        <div class="project-title" data-en="Power Two-Wheeler Simulator" data-de="Power Motorrad Simulator">Power Two-Wheeler Simulator</div>
+                    </div>
+                    <p class="project-description" data-en="Developing a realistic motorbike simulator with physics-based movement and training scenarios." data-de="Entwicklung eines realistischen Motorradsimulators mit physikbasierter Bewegung und Trainingsszenarien.">Developing a realistic motorbike simulator with physics-based movement and training scenarios.</p>
+                    <div class="tech-stack">
+                        <span class="tech-tag">Unity</span>
+                        <span class="tech-tag">C#</span>
+                        <span class="tech-tag">Blender</span>
+                    </div>
+                    <div class="project-highlights">
+                        <ul>
+                            <li data-en="Physics-based vehicle behavior" data-de="Physikbasiertes Fahrzeugverhalten">Physics-based vehicle behavior</li>
+                            <li data-en="Camera follow system" data-de="Kamera-Folgesystem">Camera follow system</li>
+                            <li data-en="Collision detection & game logic" data-de="Kollisionserkennung & Spiellogik">Collision detection & game logic</li>
+                            <li style="background: rgba(167, 139, 250, 0.15); padding: 8px 12px; border-radius: 4px; border-left: 3px solid #a78bfa;" data-en="Custom 3D assets created and modified using Blender" data-de="Benutzerdefinierte 3D-Assets mit Blender erstellt und modifiziert">🔑 Custom 3D assets created and modified using Blender</li>
+                            <li data-en="Integration of modeled components into Unity environment" data-de="Integration modellierter Komponenten in Unity">Integration of modeled components into Unity</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-header">
+                        <div class="project-icon">⚙️</div>
+                        <div class="project-title" data-en="Parametric Bevel Gear" data-de="Parametrisches Kegelrad">Parametric Bevel Gear</div>
+                    </div>
+                    <p class="project-description" data-en="Designed a parametric straight-tooth bevel gear with sine tooth profile optimized for 3D printing and additive manufacturing." data-de="Entwurf eines parametrischen Kegelrads mit geraden Zähnen und Sinuszahnprofil für 3D-Druck.">Designed a parametric straight-tooth bevel gear with sine tooth profile optimized for 3D printing and additive manufacturing.</p>
+                    <div class="tech-stack">
+                        <span class="tech-tag">IceSL</span>
+                        <span class="tech-tag">Lua</span>
+                        <span class="tech-tag">CAD</span>
+                        <span class="tech-tag">3D Printing</span>
+                    </div>
+                    <div class="project-highlights">
+                        <ul>
+                            <li data-en="Parametric control of tooth geometry" data-de="Parametrische Kontrolle der Zahngeometrie">Parametric tooth geometry control</li>
+                            <li data-en="Sine tooth profile for smooth engagement" data-de="Sinuszahnprofil für sanfte Einbindung">Sine tooth profile for smooth engagement</li>
+                            <li data-en="Optimized for 3D printing manufacturability" data-de="Für 3D-Druck optimiert">Optimized for 3D printing</li>
+                            <li data-en="Alternative geometric modeling approaches" data-de="Alternative Modellierungsansätze">Alternative modeling approaches</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section class="skills" id="skills">
+            <h2 class="section-title" data-en="Skills & Technologies" data-de="Fähigkeiten & Technologien">Skills & Technologies</h2>
+            <div class="skills-container">
+                <div class="skill-category">
+                    <h3 data-en="🧠 Robotics Core" data-de="🧠 Robotik-Kernkompetenzen">🧠 Robotics Core</h3>
+                    <ul class="skill-list">
+                        <li class="skill-tag">Localization & Navigation</li>
+                        <li class="skill-tag">Sensor Fusion (GPS/IMU/LiDAR)</li>
+                        <li class="skill-tag">Obstacle Avoidance</li>
+                        <li class="skill-tag">ROS / ROS2</li>
+                        <li class="skill-tag">Path Planning</li>
+                    </ul>
+                </div>
+
+                <div class="skill-category">
+                    <h3 data-en="💻 Programming" data-de="💻 Programmierung">💻 Programming</h3>
+                    <ul class="skill-list">
+                        <li class="skill-tag">Python</li>
+                        <li class="skill-tag">C++ (Embedded)</li>
+                        <li class="skill-tag">C# (Unity)</li>
+                        <li class="skill-tag">Embedded C</li>
+                        <li class="skill-tag">Lua</li>
+                    </ul>
+                </div>
+
+                <div class="skill-category">
+                    <h3 data-en="🔬 AI / ML" data-de="🔬 KI / ML">🔬 AI / ML</h3>
+                    <ul class="skill-list">
+                        <li class="skill-tag">Scikit-learn</li>
+                        <li class="skill-tag">Data Preprocessing</li>
+                        <li class="skill-tag">Regression & Classification</li>
+                        <li class="skill-tag">NumPy</li>
+                        <li class="skill-tag">Pandas</li>
+                        <li class="skill-tag">Matplotlib</li>
+                    </ul>
+                </div>
+
+                <div class="skill-category">
+                    <h3 data-en="🔬 Computer Vision" data-de="🔬 Computersehen">🔬 Computer Vision</h3>
+                    <ul class="skill-list">
+                        <li class="skill-tag">OpenCV</li>
+                        <li class="skill-tag">YOLO</li>
+                        <li class="skill-tag">Image Processing</li>
+                        <li class="skill-tag">Real-time Detection</li>
+                    </ul>
+                </div>
+
+                <div class="skill-category">
+                    <h3 data-en="🔌 Hardware & Embedded" data-de="🔌 Hardware & Embedded">🔌 Hardware & Embedded</h3>
+                    <ul class="skill-list">
+                        <li class="skill-tag">ESP32</li>
+                        <li class="skill-tag">Raspberry Pi</li>
+                        <li class="skill-tag">FreeRTOS</li>
+                        <li class="skill-tag">HC-SR04 Ultrasonic</li>
+                        <li class="skill-tag">BNO055 IMU</li>
+                        <li class="skill-tag">NEO-6M GPS</li>
+                        <li class="skill-tag">LiDAR (LD20)</li>
+                        <li class="skill-tag">Motor Control</li>
+                        <li class="skill-tag">WiFi-based Robot Control</li>
+                    </ul>
+                </div>
+
+                <div class="skill-category">
+                    <h3 data-en="🛠️ Tools & Frameworks" data-de="🛠️ Werkzeuge">🛠️ Tools & Frameworks</h3>
+                    <ul class="skill-list">
+                        <li class="skill-tag">Git & GitHub</li>
+                        <li class="skill-tag">Linux</li>
+                        <li class="skill-tag">Unity (URP, XR)</li>
+                        <li class="skill-tag" data-en="Blender (Low-poly, Assets, Simulation)" data-de="Blender (Low-Poly, Assets, Simulation)">Blender (Low-poly, Assets, Simulation)</li>
+                        <li class="skill-tag">VS Code</li>
+                    </ul>
+                </div>
+
+                <div class="skill-category">
+                    <h3 data-en="🌐 Languages" data-de="🌐 Sprachen">🌐 Languages</h3>
+                    <ul class="skill-list">
+                        <li class="skill-tag" data-en="English — C1" data-de="Englisch — C1">English — C1</li>
+                        <li class="skill-tag" data-en="German — B1" data-de="Deutsch — B1">German — B1</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Journey Section -->
+        <section class="content-section" id="journey">
+            <h2 data-en="🚀 What I'm Currently Working On" data-de="🚀 Worauf ich mich derzeit konzentriere">🚀 What I'm Currently Working On</h2>
+            <ul>
+                <li data-en="Building small, hands-on robotics and AI projects to strengthen practical skills" data-de="Bau von kleinen, praktischen Robotik- und KI-Projekten zur Stärkung praktischer Fähigkeiten">Building small, hands-on robotics and AI projects to strengthen practical skills</li>
+                <li data-en="Developing a realistic power two-wheeler simulator in Unity" data-de="Entwicklung eines realistischen Motorrad-Simulators in Unity">Developing a realistic power two-wheeler simulator in Unity</li>
+                <li data-en="Improving my understanding of machine learning and its applications in robotics" data-de="Verbesserung meines Verständnisses von Machine Learning und seinen Anwendungen in der Robotik">Improving my understanding of machine learning and its applications in robotics</li>
+                <li data-en="Preparing for robotics internships and working student roles in Germany" data-de="Vorbereitung auf Robotik-Praktika und Positionen als wissenschaftliche Hilfskraft in Deutschland">Preparing for robotics internships and working student roles in Germany</li>
+            </ul>
+
+            <h2 data-en="🔭 What's Next" data-de="🔭 Was kommt als Nächstes">🔭 What's Next</h2>
+            <ul>
+                <li data-en="Applying machine learning and computer vision to robotics systems" data-de="Anwendung von Machine Learning und Computer Vision auf Robotersysteme">Applying machine learning and computer vision to robotics systems</li>
+                <li data-en="Exploring ROS/ROS2 for scalable robotics development" data-de="Erkundung von ROS/ROS2 für skalierbare Robotikentwicklung">Exploring ROS/ROS2 for scalable robotics development</li>
+                <li data-en="Building more real-world autonomous systems projects" data-de="Bau von mehr realen autonomen Systemprojekten">Building more real-world autonomous systems projects</li>
+                <li data-en="Contributing to industry-level robotics problems and teams" data-de="Beitrag zu Robotik-Problemen und Teams auf Industrieniveau">Contributing to industry-level robotics problems and teams</li>
+            </ul>
+        </section>
+
+        <!-- How I Work Section -->
+        <section class="content-section">
+            <h2 data-en="⚙️ How I Work" data-de="⚙️ Wie ich arbeite">⚙️ How I Work</h2>
+            <p data-en="I approach engineering as a system, not just code." data-de="Ich betrachte Ingenieurwesen als System, nicht nur als Code.">I approach engineering as a system, not just code.</p>
+            
+            <p data-en="When building a project, I focus on:" data-de="Wenn ich ein Projekt aufbaue, konzentriere ich mich auf:">When building a project, I focus on:</p>
+            <ul>
+                <li data-en="Breaking problems into smaller, testable components" data-de="Aufteilen von Problemen in kleinere, testbare Komponenten">Breaking problems into smaller, testable components</li>
+                <li data-en="Rapid prototyping (often using simple setups before full integration)" data-de="Schnelle Prototypenentwicklung (oft mit einfachen Setups vor vollständiger Integration)">Rapid prototyping (often using simple setups before full integration)</li>
+                <li data-en="Iterative debugging using real-world testing instead of assumptions" data-de="Iteratives Debugging mit realen Tests statt Annahmen">Iterative debugging using real-world testing instead of assumptions</li>
+                <li data-en="Designing fallback mechanisms when systems fail (e.g., switching navigation modes when GPS is unreliable)" data-de="Entwurf von Fallback-Mechanismen bei Systemausfällen (z. B. Umschalten von Navigationsmodi bei unzuverlässigem GPS)">Designing fallback mechanisms when systems fail (e.g., switching navigation modes when GPS is unreliable)</li>
+            </ul>
+
+            <p data-en="I prioritize <strong>robustness over perfection</strong> — ensuring systems continue to function even in imperfect conditions." data-de="Ich priorisiere <strong>Robustheit vor Perfektion</strong> — stelle sicher, dass Systeme auch unter unvollkommenen Bedingungen funktionieren.">I prioritize <strong>robustness over perfection</strong> — ensuring systems continue to function even in imperfect conditions.</p>
+
+            <p data-en="I also actively combine:" data-de="Ich kombiniere auch aktiv:">I also actively combine:</p>
+            <ul>
+                <li data-en="Hardware + software integration" data-de="Hardware- und Softwareintegration">Hardware + software integration</li>
+                <li data-en="Real-world constraints + simulation environments" data-de="Reale Einschränkungen + Simulationsumgebungen">Real-world constraints + simulation environments</li>
+            </ul>
+        </section>
+
+        <!-- Beyond Work Section -->
+        <section class="content-section">
+            <h2 data-en="🌿 Beyond Work" data-de="🌿 Jenseits der Arbeit">🌿 Beyond Work</h2>
+            <p data-en="Outside of engineering, I focus heavily on discipline, growth, and balance." data-de="Außerhalb von Ingenieurwesen konzentriere ich mich stark auf Disziplin, Wachstum und Gleichgewicht.">Outside of engineering, I focus heavily on discipline, growth, and balance.</p>
+            <ul>
+                <li data-en="🧘 Practicing daily meditation to improve focus and mental clarity" data-de="🧘 Tägliche Meditation zur Verbesserung von Konzentration und mentaler Klarheit">Practicing daily meditation to improve focus and mental clarity</li>
+                <li data-en="💪 Strength training and fitness as a core part of my routine" data-de="💪 Krafttraining und Fitness als Kernbestandteil meiner Routine">Strength training and fitness as a core part of my routine</li>
+                <li data-en="🌍 Exploring new places and experiences while living in Germany" data-de="🌍 Erkundung neuer Orte und Erfahrungen beim Leben in Deutschland">Exploring new places and experiences while living in Germany</li>
+                <li data-en="📚 Reading and learning about self-development and mindset" data-de="📚 Lesen und Lernen über Selbstentwicklung und Mindset">Reading and learning about self-development and mindset</li>
+            </ul>
+
+            <p data-en="I believe that <strong>strong personal discipline translates into better engineering decisions.</strong>" data-de="Ich glaube, dass <strong>starke persönliche Disziplin zu besseren Ingenieurentscheidungen führt.</strong>">I believe that <strong>strong personal discipline translates into better engineering decisions.</strong></p>
+        </section>
+
+        <!-- Philosophy Section -->
+        <section class="philosophy">
+            <h2 data-en="🧩 Engineering Philosophy" data-de="🧩 Ingenieur-Philosophie">🧩 Engineering Philosophy</h2>
+            <p data-en="I believe robotics should not just work in ideal conditions — but adapt, recover, and perform reliably in unpredictable real-world environments." data-de="Ich glaube, dass Robotik nicht nur unter idealen Bedingungen funktionieren sollte — sondern sich anpassen, erholen und zuverlässig in unvorhersehbaren realen Umgebungen arbeiten sollte.">I believe robotics should not just work in ideal conditions — but adapt, recover, and perform reliably in unpredictable real-world environments.</p>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact" id="contact">
+            <h2 data-en="Let's connect! Feel free to reach out." data-de="Lassen Sie uns verbinden! Zögern Sie nicht, mich zu kontaktieren.">Let's connect! Feel free to reach out.</h2>
+            <div class="contact-cards">
+                <a href="mailto:dhwaniyvora@gmail.com" class="contact-card">
+                    <div class="contact-icon">📧</div>
+                    <div class="contact-label" data-en="EMAIL" data-de="E-MAIL">EMAIL</div>
+                    <div class="contact-value">dhwaniyvora@gmail.com</div>
+                </a>
+                <a href="tel:+491551033844" class="contact-card">
+                    <div class="contact-icon">📱</div>
+                    <div class="contact-label" data-en="PHONE" data-de="TELEFON">PHONE</div>
+                    <div class="contact-value">+49 15510 338448</div>
+                </a>
+                <div class="contact-card">
+                    <div class="contact-icon">📍</div>
+                    <div class="contact-label" data-en="LOCATION" data-de="STANDORT">LOCATION</div>
+                    <div class="contact-value">Deggendorf, Germany</div>
+                </div>
+                <a href="https://linkedin.com/in/dhwanivora18" target="_blank" class="contact-card">
+                    <div class="contact-icon">💼</div>
+                    <div class="contact-label" data-en="LINKEDIN" data-de="LINKEDIN">LINKEDIN</div>
+                    <div class="contact-value" data-en="Connect on LinkedIn" data-de="Verbindung auf LinkedIn">Connect on LinkedIn</div>
+                </a>
+                <a href="https://github.com/wakeupdhwaniii" target="_blank" class="contact-card">
+                    <div class="contact-icon">💻</div>
+                    <div class="contact-label" data-en="GITHUB" data-de="GITHUB">GITHUB</div>
+                    <div class="contact-value" data-en="View My Code" data-de="Meine Codes ansehen">View My Code</div>
+                </a>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer>
+            <p data-en="© 2024 Dhwani Vora. Designed & Built with care." data-de="© 2024 Dhwani Vora. Mit Sorgfalt entworfen und gebaut.">© 2024 Dhwani Vora. Designed & Built with care.</p>
+        </footer>
+    </div>
+
+    <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
+        // Generate starfield
+        const starfield = document.getElementById('starfield');
+        for (let i = 0; i < 100; i++) {
+            const star = document.createElement('div');
+            star.className = 'star';
+            star.style.left = Math.random() * 100 + '%';
+            star.style.top = Math.random() * 100 + '%';
+            star.style.animationDelay = Math.random() * 3 + 's';
+            starfield.appendChild(star);
+        }
+
+        // Language switching
+        let currentLanguage = 'en';
+
+        function setLanguage(lang) {
+            currentLanguage = lang;
+            
+            document.querySelectorAll('[data-en][data-de]').forEach(element => {
+                element.textContent = element.getAttribute(`data-${lang}`);
+            });
+
+            document.querySelectorAll('.lang-btn').forEach(btn => {
+                btn.classList.remove('active');
+                if (btn.getAttribute('data-lang') === lang) {
+                    btn.classList.add('active');
+                }
+            });
+
+            localStorage.setItem('language', lang);
+        }
+
+        document.querySelectorAll('.lang-btn').forEach(btn => {
+            btn.addEventListener('click', function() {
+                setLanguage(this.getAttribute('data-lang'));
+            });
+        });
+
+        const savedLanguage = localStorage.getItem('language') || 'en';
+        setLanguage(savedLanguage);
+
+        // Smooth scroll
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavio
